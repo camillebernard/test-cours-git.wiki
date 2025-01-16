@@ -2,6 +2,6 @@
 - [Accueil](Home)
 - [Documentation](Documentation)
 - [Guides](#)
-  - [Installation](Guides/Installation)
-  - [Configuration](Guides/Configuration)
+  - [Installation](Guides-Installation)
+  - [Configuration](Guides-Configuration)
 
